@@ -51,6 +51,28 @@
 
 如果导师没给工作站，有些时候不得不用 WSL。
 
+### （3）安装后自检
+
+工具装好后，建议先做一次快速验收，确认它们真的能用，再继续往下学。
+
+- Python：`python --version`，`pip --version`
+- Conda：`conda --version`，`conda info`
+- Git：`git --version`，`git config --global user.name`，`git config --global user.email`
+- Docker：打开 Docker Desktop 后执行 `docker version`，`docker info`
+- WSL：`wsl --list --verbose`
+
+如果命令报 `not recognized` 或 `command not found`，通常说明没有加到 PATH，或者终端没有重新打开。
+如果 Docker 报连接失败，先确认 Docker Desktop 已启动。
+如果 WSL 没有结果，先检查 Windows 功能里是否启用了 WSL。
+
+下面这几个点都正常，基本就可以继续了：
+
+- Python 和 `pip` 能正常输出版本号
+- Conda 能看到当前安装信息
+- Git 能看到你的姓名和邮箱配置
+- Docker 能连上 daemon
+- WSL 能列出已安装发行版
+
 ## 2. 如何和 AI 对话
 
 ### （1）提示词准备
